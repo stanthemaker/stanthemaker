@@ -2,7 +2,7 @@
 
 - 🔭 I’m currently a **UC Berkeley 1st year PhD student**
 
-- 🌱 I’m interested in **Computational Imaging**
+- 🌱 I’m interested in **Optics and Computational Imaging**
 
 - 👨‍💻 All of my projects are available at [https://github.com/stanthemaker](https://github.com/stanthemaker)
 
