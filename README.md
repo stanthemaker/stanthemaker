@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Stan(Wei-Shan) Weng</h1>
 
-- 🔭 I’m currently a **UC Berkeley 1st year PhD student**
+- 🔭 I’m currently a **UC Berkeley 2nd year PhD student**
 
 - 🌱 I’m interested in **Optics and Computational Imaging**
 
